@@ -1,2 +1,2 @@
 # ARC-Invariant
-Foundational Statement
+A foundational Statement for Authority, Responsibility and Consequence framework
