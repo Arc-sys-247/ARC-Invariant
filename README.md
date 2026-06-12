@@ -1,0 +1,2 @@
+# ARC-Invariant
+Foundational Statement
